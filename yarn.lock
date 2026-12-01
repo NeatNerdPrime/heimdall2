@@ -192,10 +192,10 @@
     "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-config-service@3.1177.0":
-  version "3.1177.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-config-service/-/client-config-service-3.1177.0.tgz#28699d7a0e4583f8ec664e9bc5ad3fa60ce55eb8"
-  integrity sha512-8ZZZqnKQuqMPDXOD/75X8GDKjhPztPO4rjJrw1qQ1l499jRhDQSEyzcyL+51Y03LXfm9r9OvFSAZsfe3fah5Xg==
+"@aws-sdk/client-config-service@3.1179.0":
+  version "3.1179.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-config-service/-/client-config-service-3.1179.0.tgz#8c8273dcfa760385ad81a7a29cf7848520e8d14a"
+  integrity sha512-cpvNTeqRPTrwEZQBPr6/ETaUMRINtJvo12t6pDCLgnHSWLAsMw/1gN/0vBkJ0+vy3HWWLiTJhBJjIc0VO3ZUfg==
   dependencies:
     "@aws-sdk/core" "^3.981.2"
     "@aws-sdk/credential-provider-node" "^3.972.99"
